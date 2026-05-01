@@ -20,7 +20,7 @@
     <PackageReference Include="DnsClient" Version="1.8.0" />
     <PackageReference Include="PeyrSharp.Core" Version="2.1.0.2312" />
     <PackageReference Include="PeyrSharp.Env" Version="2.1.0.2312" />
-    <PackageReference Include="RestSharp" Version="112.1.0" />
+    <PackageReference Include="RestSharp" Version="114.0.0" />
     <PackageReference Include="Whois" Version="3.0.1" />
   </ItemGroup>
 
